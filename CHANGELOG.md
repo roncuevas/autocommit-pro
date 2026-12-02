@@ -63,3 +63,4 @@ Registro de ejecuciones automáticas cuando `DESTINATION_MODE="self"` está habi
 - 2026-11-30 09:30:03 — autocommit #3/4
 - 2026-11-30 09:30:03 — autocommit #4/4
 - 2026-12-01 09:30:02 — autocommit #1/1
+- 2026-12-02 09:30:02 — autocommit #1/2
